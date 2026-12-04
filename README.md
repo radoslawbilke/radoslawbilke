@@ -48,7 +48,7 @@ Outside code: 📷 photography · 🚴 cycling · 🏋️ working out
 
 ## Experience
 
-- **Symfonia** (01.2026 – 10.2026) — **Senior Frontend Developer**
+- **Symfonia** (01.2026 – 10.2026) — **Senior Frontend Developer | AI-Native Developer**
   - Led full migration from Vue 2 to Vue 3, including 5 core modules and refactoring of legacy code
   - Consolidated 3 separate application instances into a single Vue 3 app, moving the frontend toward a headless architecture
   - Defined team AI development standards through Claude Code instructions covering project architecture, conventions, and coding standards
