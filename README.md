@@ -48,18 +48,18 @@ Outside code: 📷 photography · 🚴 cycling · 🏋️ working out
 
 ## Experience
 
-- **Symfonia** (2026–present) — **Senior Frontend Developer**
+- **Symfonia** (01.2026 – 10.2026) — **Senior Frontend Developer**
   - Led full migration from Vue 2 to Vue 3, including 5 core modules and refactoring of legacy code
   - Consolidated 3 separate application instances into a single Vue 3 app, moving the frontend toward a headless architecture
   - Defined team AI development standards through Claude Code instructions covering project architecture, conventions, and coding standards
   - Leveraged AI agents for requirements analysis, planning, implementation, refactoring and code verification
-- **Symfonia** (2023–2025) — **Mid Frontend Developer**
+- **Symfonia** (11.2022 – 12.2025) — **Mid Frontend Developer**
   - Built the employee requests and form templates module from scratch
   - Removed 50 duplicate Vue components by consolidating them into reusable ones
   - Cleaned up around 20,000 lines of unused CSS/SCSS, reducing codebase size and complexity
   - Built advanced shared components, e.g. recursive categories tree and summary modal with Apache ECharts data visualization
   - Fixed a large share of recurring bugs, freeing team capacity for new feature development
-- **IT-Leaders** (2022) — **Junior Frontend Developer**.
+- **IT-Leaders** (02.2022 - 10.2022) — **Junior Frontend Developer**.
 
 ## Commercial projects
 
