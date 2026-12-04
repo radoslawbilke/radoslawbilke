@@ -1,10 +1,14 @@
 # Hi
 
-**Frontend Developer — Vue.js & TypeScript · Poznań, Poland**
+**Senior Frontend Developer | AI-Native | Vue.js | TypeScript | · Poznań, Poland**
 
-I'm a Frontend Developer with 5 years of commercial experience, specializing in Vue.js, JavaScript and TypeScript. I take ownership of the projects I work on, from requirements to production, and focus on writing clean, efficient and maintainable code. Comfortable working both independently and as part of a team. AI is part of my daily workflow.
+I am a Frontend Developer with 5 years of commercial experience, specializing in Vue.js, JavaScript, and TypeScript. I take ownership of projects and focus on writing clean, efficient, and maintainable code.
 
-Currently expanding into the backend with Node.js, working towards becoming a Fullstack Developer.
+I work effectively both independently and as part of a team and I am open to working with different frameworks.
+
+I use AI throughout the software development lifecycle, leveraging agentic workflows and spec-driven development.
+
+Currently, I am expanding my backend skills with Node.js, working towards becoming an AI-Native Fullstack Developer.
 
 Outside code: 📷 photography · 🚴 cycling · 🏋️ working out
 
@@ -45,15 +49,16 @@ Outside code: 📷 photography · 🚴 cycling · 🏋️ working out
 ## Experience
 
 - **Symfonia** (2026–present) — **Senior Frontend Developer**
-  - Taking technical and architectural decisions
-  - Leading refactoring and the Vue.js 2 → 3 migration
-  - Improving performance and quality
-  - Collaborating with cross-functional teams
+  - Led full migration from Vue 2 to Vue 3, including 5 core modules and refactoring of legacy code
+  - Consolidated 3 separate application instances into a single Vue 3 app, moving the frontend toward a headless architecture
+  - Defined team AI development standards through Claude Code instructions covering project architecture, conventions, and coding standards
+  - Leveraged AI agents for requirements analysis, planning, implementation, refactoring and code verification
 - **Symfonia** (2023–2025) — **Mid Frontend Developer**
-  - Developing features, modules and reusable UI components
-  - Resolving bugs and refactoring legacy code
-  - Writing and maintaining E2E tests
-  - Working in a Scrum team
+  - Built the employee requests and form templates module from scratch
+  - Removed 50 duplicate Vue components by consolidating them into reusable ones
+  - Cleaned up around 20,000 lines of unused CSS/SCSS, reducing codebase size and complexity
+  - Built advanced shared components, e.g. recursive categories tree and summary modal with Apache ECharts data visualization
+  - Fixed a large share of recurring bugs, freeing team capacity for new feature development
 - **IT-Leaders** (2022) — **Junior Frontend Developer**.
 
 ## Commercial projects
