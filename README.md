@@ -63,10 +63,10 @@ Outside code: 📷 photography · 🚴 cycling · 🏋️ working out
 
 ## Commercial projects
 
-| Project                                                       | Description                      | Tech                                          |
-| ------------------------------------------------------------- | -------------------------------- | --------------------------------------------- |
-| [Symfonia HR](https://symfonia.pl/oprogramowanie/symfonia_hr) | Robust HR cloud application.     | Vue 2 / 3, TypeScript, Pinia, Cypress, Docker |
-| [IT-Leaders Platform](https://it-leaders.pl)                  | IT-focused recruitment platform. | Vue.js, JavaScript                            |
+| Project                                                       | Description                      | Tech                                                                                                                                                                            |
+| ------------------------------------------------------------- | -------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [Symfonia HR](https://symfonia.pl/oprogramowanie/symfonia_hr) | Robust HR cloud application.     | Vue.js 2, Vue.js 3, JavaScript, TypeScript, Pinia, Vuex, Vue Router, Vite, Bootstrap, Cypress, Playwright, Storybook, Docker, jQuery, PHP, Laravel, Claude Code, GitHub Copilot |
+| [IT-Leaders Platform](https://it-leaders.pl)                  | IT-focused recruitment platform. | Vue.js 2, Nuxt 2, JavaScript, Tailwind                                                                                                                                          |
 
 ## Current projects
 
